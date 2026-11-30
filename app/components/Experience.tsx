@@ -10,24 +10,29 @@ export type ExperienceProps = {
 export function Experience({ items }: ExperienceProps) {
   return (
     <section className="section white" id="experience">
-      <div className="eyebrow reveal">03 - Experience</div>
+      <div className="eyebrow reveal">04 - Experience</div>
       <h2 className="sectionHeading reveal reveal-delay-1">
         Experience from <i>2014 to now</i>
       </h2>
       <p className="sectionSub reveal reveal-delay-2">
-        Frontend architecture, full-stack client delivery, and web products built across India and
-        Slovenia.
+        Frontend architecture, full-stack client delivery, and web products
+        built across India and Slovenia.
       </p>
 
       <div className={styles.list}>
         {items.map((item) => (
-          <article className={`${styles.row} reveal`} key={`${item.company}-${item.period}`}>
+          <article
+            className={`${styles.row} reveal`}
+            key={`${item.company}-${item.period}`}
+          >
             <div>
               <div className={styles.period}>
                 <Icon name="calendar-event" />
                 {item.period}
               </div>
-              {item.current ? <span className={styles.current}>Current</span> : null}
+              {item.current ? (
+                <span className={styles.current}>Current</span>
+              ) : null}
             </div>
             <div>
               <h3 className={styles.role}>
@@ -37,7 +42,9 @@ export function Experience({ items }: ExperienceProps) {
               <div className={styles.company}>
                 <Icon name={item.companyIcon} />
                 <span>{item.company}</span>
-                {item.dates ? <span className={styles.dates}>· {item.dates}</span> : null}
+                {item.dates ? (
+                  <span className={styles.dates}>· {item.dates}</span>
+                ) : null}
               </div>
               <p className={styles.note}>{item.note}</p>
               <Pills items={item.tags} mutedFrom={4} />
@@ -58,7 +65,10 @@ export function Experience({ items }: ExperienceProps) {
           <Icon name="language" />
           <div>
             <h3>Languages</h3>
-            <p>English (native or bilingual), Hindi (native), Slovenian (elementary)</p>
+            <p>
+              English (native or bilingual), Hindi (native), Slovenian
+              (elementary)
+            </p>
           </div>
         </div>
       </div>

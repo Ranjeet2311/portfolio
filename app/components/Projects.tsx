@@ -21,7 +21,7 @@ export function Projects({
   return (
     <section className="section tinted" id="projects">
       <div className={`eyebrow ${reveal}`}>
-        {archive ? "Project archive" : "04 - Selected work"}
+        {archive ? "Project archive" : "02 - Selected work"}
       </div>
       <Heading className={`sectionHeading ${reveal} reveal-delay-1`}>
         {archive ? (
