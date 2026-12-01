@@ -132,10 +132,12 @@ export const experience: ExperienceItem[] = [
     company: "Gospodar zdravja d.o.o. | Soamed",
     dates: "May 2025 - present · Ljubljana",
     companyIcon: "building",
-    note: "Own the frontend architecture of a multi-tenant SaaS platform, including authentication, organization switching, roles, and plan-based features. Built a full-stack patient recovery app, a booking frontend, and a multilingual help centre; created and manage project repositories and handle releases.",
+    note: "Own SOAPREVENT's frontend architecture for a multilingual, multi-tenant occupational health platform, including organization switching, role-based invitations, plan-gated features, employee and examination workflows, reports, and admin onboarding. Built the original OIDC integration and route protection, contributed BFF authentication and session updates, and added a server-side CRM gateway. Independently delivered a full-stack patient recovery app, built a multi-clinic booking frontend with 19 unit tests, and created a 10-page help centre in three languages. Maintain project repositories and support releases and production updates.",
     tags: [
       "Multi-tenant SaaS",
       "Authentication layer",
+      "Role-based invitations",
+      "CRM integration",
       "Organization switching",
       "Per-organization roles",
       "Plan-based features",

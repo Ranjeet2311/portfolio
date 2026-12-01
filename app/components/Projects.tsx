@@ -53,9 +53,13 @@ export function Projects({
               {featured.label}
             </div>
             <h3 className={styles.featuredName}>{featured.name}</h3>
-            <p className={styles.featuredDescription}>{featured.description}</p>
+            {featured.description.split("\n\n").map((paragraph) => (
+              <p className={styles.featuredDescription} key={paragraph}>
+                {paragraph}
+              </p>
+            ))}
             <div className={styles.featuredNote}>{featured.note}</div>
-            <Pills items={featured.tags} mutedFrom={3} />
+            <Pills items={featured.tags} mutedFrom={featured.tags.length} />
           </div>
           <div className={styles.featuredVisual}>
             <Icon name={featured.icon} />
@@ -93,7 +97,7 @@ export function Projects({
               <Icon name="terminal-2" />
               {project.note}
             </div>
-            <Pills items={project.tags} mutedFrom={1} />
+            <Pills items={project.tags} mutedFrom={project.tags.length} />
             {project.href && (
               <div className={styles.links}>
                 <a

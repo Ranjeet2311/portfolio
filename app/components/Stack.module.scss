@@ -49,29 +49,16 @@
 
 .item {
   align-items: center;
-  color: var(--mid);
+  color: var(--ink-2);
   display: flex;
   font-size: var(--text-body);
   gap: 9px;
 
   i {
-    color: var(--line);
+    color: var(--accent);
     flex-shrink: 0;
     font-size: var(--text-small);
   }
-}
-
-.high {
-  color: var(--ink-2);
-  font-weight: 500;
-
-  i {
-    color: var(--accent);
-  }
-}
-
-.medium i {
-  color: var(--accent-3);
 }
 
 @include down("desktop") {

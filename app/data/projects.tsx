@@ -2,53 +2,108 @@ import type { FeaturedProject, ProjectItem } from "../types/portfolio";
 import { personalProjects } from "./personal-projects";
 
 export const featuredProject: FeaturedProject = {
-  label: "Soamed / 2025 - present",
   name: (
     <>
-      Multi-tenant SaaS <i>platform</i>
+      SOAPREVENT <i>SaaS platform</i>
     </>
   ),
+  label: "SOAMED / 2025 - present",
   description:
-    "Own the frontend architecture of a B2B SaaS platform used by multiple organizations. Built organization switching, organization-specific roles, and subscription-based features. Designed Backend-for-Frontend authentication with OIDC and PKCE: tokens stay server-side in Durable Objects, while the browser holds an HttpOnly session cookie. Django enforces tenant data isolation.",
+    "Own the frontend architecture of a multilingual, multi-tenant B2B SaaS platform for occupational health, used by multiple organizations. Built organization switching, role-based user invitations, plan-gated features, employee and examination workflows, reports, and an admin onboarding flow in Slovenian, English, and Croatian.\n\nWorked on OIDC authentication and the Backend-for-Frontend that keeps tokens server-side in Cloudflare Durable Objects while the browser holds an HttpOnly session cookie. Built the original OIDC integration and middleware route protection, contributed authentication fixes and local-development session handling, and added a server-side CRM gateway.",
   note: "// Frontend architecture / Authentication / Tenant-aware access",
   icon: "shield-lock",
   tags: [
     "Next.js",
+    "React",
     "TypeScript",
+    "Redux Toolkit",
     "RTK Query",
+    "Tailwind CSS",
+    "daisyUI",
+    "SCSS Modules",
+    "next-intl (SL / EN / HR)",
     "Cloudflare Workers",
     "Durable Objects",
     "OIDC / PKCE",
+    "Backend-for-Frontend",
+    "ECharts",
+    "FullCalendar",
+    "PDF viewer",
+    "CRM integration",
+    "Role-based invitations",
   ],
 };
 
 export const projects: ProjectItem[] = [
   {
     icon: "building-hospital",
-    type: "Soamed / Hospital project",
+    type: "SOAMED / Hospital project / 2025",
     name: "Patient Recovery App",
     description:
-      "Designed and built a patient recovery app in seven days of development: care guidance, exercise videos, medical-device information, PROM and PREM questionnaires, and page ratings. Owned the interface, API routes, SQL schema and migrations, with Excel exports for staff.",
-    note: "// Full-stack ownership / Seven development days",
-    tags: ["Next.js", "TypeScript", "Cloudflare Workers", "D1", "Kysely"],
+      "Designed and built a mobile-first, full-stack patient recovery application from scratch, owning the frontend, API routes, Cloudflare D1 database schema, and versioned SQL migrations. Delivered care guidance, exercise videos, medical-device information, config-driven PROM and PREM questionnaires, page ratings, and browser-generated Excel exports for staff. Implemented Basic Auth and separate download-key protection, with staging and production databases.",
+    note: "// Full-stack ownership / PROM & PREM questionnaires / Staff Excel exports",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Bootstrap",
+      "Sass Modules",
+      "Cloudflare D1",
+      "Kysely",
+      "API routes",
+      "SQL migrations",
+      "Config-driven forms",
+      "SheetJS / Excel export",
+      "Basic Auth",
+      "Cloudflare Workers",
+      "OpenNext",
+      "GitLab CI/CD",
+    ],
   },
   {
     icon: "calendar-event",
-    type: "Soamed / Multi-clinic product",
+    type: "SOAMED / Multi-clinic product / 2026",
     name: "Online Appointment Booking",
     description:
-      "Built the complete frontend of a booking app serving multiple clinics from one deployment. Patients choose a service, location, and time before entering their details. Server-held slots have a countdown, and backend validation errors appear beside the relevant fields.",
-    note: "// Complete frontend / Multiple clinics / Slot countdown",
-    tags: ["Next.js", "TypeScript", "Zustand", "Vitest", "Cloudflare Workers"],
+      "Built the complete frontend of a booking app serving multiple clinics from one deployment. Patients choose a service, location, and time before entering their details. Integrated the booking REST APIs through typed fetch services and custom hooks, with Zustand managing application state. Built a custom date picker and countdown for server-held slots, surfaced backend validation errors beside the relevant fields, and wrote unit tests across files with Vitest.",
+    note: "// Multi-step flow / Slot locking / Multiple clinics",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Zustand",
+      "Tailwind CSS",
+      "daisyUI",
+      "SCSS Modules",
+      "Vitest",
+      "Unit testing",
+      "REST API integration",
+      "Custom date picker",
+      "Slot countdown",
+      "Cloudflare Workers",
+    ],
   },
   {
     icon: "book",
-    type: "Soamed / Product documentation",
+    type: "SOAMED / Product documentation / 2026",
     name: "Multilingual Help Centre",
     description:
-      "Built an 11-page product guide in Slovenian, English, and Croatian. Typed content blocks keep content separate from layout, with a shared navigation model, expandable sidebar, breadcrumbs, and an on-page table of contents. Access is through the product.",
-    note: "// Eleven pages / Three languages / Reusable content",
-    tags: ["Next.js", "TypeScript", "Static generation", "Cloudflare Workers"],
+      "Built a product guide in Slovenian, English, and Croatian. Typed content dictionaries keep content separate from layout, with generated navigation, an expandable sidebar, breadcrumbs, and an on-page table of contents. Language preferences persist in the browser and update the document language. Pages are statically generated and deployed through GitLab CI to Cloudflare Workers. Added product-entry access restrictions and noindex directives to keep the guide out of search results.",
+    note: "// Ten pages / Three languages / Typed content model",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Static generation",
+      "i18n (SL / EN / HR)",
+      "Typed content blocks",
+      "CSS variables",
+      "GitLab CI/CD",
+      "Cloudflare Workers",
+      "OpenNext",
+      "Generated navigation",
+      "Access restriction",
+    ],
   },
   // {
   //   "icon": "browser",

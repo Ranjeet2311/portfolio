@@ -1,16 +1,10 @@
-import type { StackGroup, StackItem } from "../types/portfolio";
+import type { StackGroup } from "../types/portfolio";
 import { Icon } from "./ui/Icon";
 import styles from "./Stack.module.scss";
 
 export type StackProps = {
   groups: StackGroup[];
 };
-
-function stackItemClass(item: StackItem) {
-  if (item.level === "high") return `${styles.item} ${styles.high}`;
-  if (item.level === "medium") return `${styles.item} ${styles.medium}`;
-  return styles.item;
-}
 
 export function Stack({ groups }: StackProps) {
   return (
@@ -36,7 +30,7 @@ export function Stack({ groups }: StackProps) {
             </div>
             <div className={styles.items}>
               {group.items.map((item) => (
-                <div className={stackItemClass(item)} key={item.label}>
+                <div className={styles.item} key={item.label}>
                   <Icon name="circle-filled" />
                   {item.label}
                 </div>
