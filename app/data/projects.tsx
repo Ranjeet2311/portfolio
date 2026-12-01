@@ -37,8 +37,8 @@ export const projects: ProjectItem[] = [
     type: "Soamed / Multi-clinic product",
     name: "Online Appointment Booking",
     description:
-      "Built the complete frontend of a booking app serving four clinics from one deployment. Patients choose a service, location, and time before entering their details. Server-held slots have a countdown, and backend validation errors appear beside the relevant fields.",
-    note: "// Complete frontend / Four clinics / Slot countdown",
+      "Built the complete frontend of a booking app serving multiple clinics from one deployment. Patients choose a service, location, and time before entering their details. Server-held slots have a countdown, and backend validation errors appear beside the relevant fields.",
+    note: "// Complete frontend / Multiple clinics / Slot countdown",
     tags: ["Next.js", "TypeScript", "Zustand", "Vitest", "Cloudflare Workers"],
   },
   {

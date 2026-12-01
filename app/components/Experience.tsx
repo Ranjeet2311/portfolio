@@ -12,7 +12,7 @@ export function Experience({ items }: ExperienceProps) {
     <section className="section white" id="experience">
       <div className="eyebrow reveal">04 - Experience</div>
       <h2 className="sectionHeading reveal reveal-delay-1">
-        Experience from <i>2014 to now</i>
+        Experience from <i>2013 to now</i>
       </h2>
       <p className="sectionSub reveal reveal-delay-2">
         Frontend architecture, full-stack client delivery, and web products

@@ -152,7 +152,7 @@ export const experience: ExperienceItem[] = [
     role: "Freelance Web Developer",
     roleIcon: "user-check",
     company: "Independent",
-    dates: "Dec 2023 - present · Ljubljana",
+    dates: "Nov 2023 - present · Ljubljana",
     companyIcon: "briefcase",
     note: "New web apps, bug fixes, additional features, and small business websites. I work with clients to define the scope and choose a suitable stack, from custom applications to Hugo and WordPress sites.",
     tags: [
@@ -171,7 +171,7 @@ export const experience: ExperienceItem[] = [
     role: "Frontend Developer",
     roleIcon: "layout",
     company: "XLAB",
-    dates: "Jun 2022 - Dec 2023 · Ljubljana",
+    dates: "Jun 2022 - Nov 2023 · Ljubljana",
     companyIcon: "building",
     note: "Built Vue, Angular, and React interfaces in the research team for businesses, public institutions, and European projects. Delivered Hugo website frontends with the design team, improved performance, and deployed approved releases through GitLab CI/CD.",
     tags: [
@@ -205,11 +205,11 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    period: "2014 - 2015",
+    period: "2013 - 2014",
     role: "Software Support",
     roleIcon: "headset",
     company: "IN Technologies (P) Ltd",
-    dates: "Mar 2014 - Jun 2015 · Gurugram, India",
+    dates: "Apr 2013 - Jul 2014 · Gurugram, India",
     companyIcon: "building",
     note: "Software troubleshooting for clients in the US, Canada and the UK.",
     tags: [
