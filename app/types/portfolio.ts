@@ -42,6 +42,7 @@ export type ExperienceItem = {
   dates?: string;
   companyIcon: IconName;
   note: string;
+  highlights?: string[];
   tags: string[];
 };
 

@@ -47,6 +47,13 @@ export function Experience({ items }: ExperienceProps) {
                 ) : null}
               </div>
               <p className={styles.note}>{item.note}</p>
+              {item.highlights?.length ? (
+                <ul className={styles.highlights}>
+                  {item.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              ) : null}
               <Pills items={item.tags} mutedFrom={4} />
             </div>
           </article>
