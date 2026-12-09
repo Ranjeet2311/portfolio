@@ -5,6 +5,8 @@
   background: var(--footer-bg);
   border-top: 1px solid var(--footer-line);
   display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
   justify-content: space-between;
   padding: 18px 52px;
 }
@@ -30,6 +32,8 @@
 
 .right {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
 
   a {

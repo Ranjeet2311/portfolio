@@ -1,4 +1,5 @@
 import { Icon } from "./ui/Icon";
+import Link from "next/link";
 import styles from "./Footer.module.scss";
 
 export type FooterProps = {
@@ -13,15 +14,16 @@ export function Footer({ year }: FooterProps) {
         ranjeet<em>.dev</em> / © {year} / Built with intention
       </div>
       <div className={styles.right}>
+        <Link href="/services">Services</Link>
         <a href="https://github.com/ranjeet2311" rel="noopener" target="_blank">
           <Icon name="brand-github" />
           GitHub
         </a>
-        <a href="https://linkedin.com/in/ranjeet" rel="noopener" target="_blank">
+        <a href="https://www.linkedin.com/in/ranjeet-dev/" rel="noopener" target="_blank">
           <Icon name="brand-linkedin" />
           LinkedIn
         </a>
-        <a href="mailto:ranjeet@example.com">
+        <a href="mailto:ranjeetkumar2311@gmail.com">
           <Icon name="mail" />
           Contact
         </a>

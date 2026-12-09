@@ -9,9 +9,9 @@ import type {
 
 export const navItems: NavItem[] = [
   { label: "About", href: "#about", icon: "user" },
+  { label: "Projects", href: "#projects", icon: "folder" },
   { label: "Stack", href: "#stack", icon: "code" },
   { label: "Experience", href: "#experience", icon: "briefcase" },
-  { label: "Projects", href: "#projects", icon: "folder" },
   { label: "Blog", href: "#blog", icon: "pencil" },
   { label: "Contact", href: "#contact", icon: "mail" },
 ];

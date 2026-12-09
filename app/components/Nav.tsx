@@ -55,7 +55,7 @@ export function Nav({
       <div className={styles.actions}>
         <a
           className={styles.cta}
-          href="mailto:ranjeet@example.com?subject=Let's work together"
+          href="mailto:ranjeetkumar2311@gmail.com?subject=Let's work together"
         >
           <Icon name="send" />
           Hire me

@@ -13,7 +13,7 @@ export function Hero({ stats }: HeroProps) {
         <div>
           <div className={styles.available}>
             <span className={styles.availableDot} />
-            Open to work / Remote / EU
+            Open to work / EU
           </div>
           <div className={styles.tag}>Senior Full Stack Engineer</div>
           <h1 className={styles.heading}>
@@ -79,7 +79,7 @@ export function Hero({ stats }: HeroProps) {
               <div className={styles.codeProperties}>
                 <div>
                   <span className={styles.keyword}>name</span>:{" "}
-                  <span className={styles.string}>"Ranjeet"</span>,
+                  <span className={styles.string}>"Ranjeet Kumar"</span>,
                 </div>
                 <div>
                   <span className={styles.keyword}>role</span>:{" "}

@@ -46,7 +46,7 @@ export function Projects({
       </div>
 
       <div className={styles.grid}>
-        <article className={`${styles.featured} ${reveal}`}>
+        <article className={`${styles.featured} ${reveal}`} id="soaprevent">
           <div>
             <div className={styles.featuredTag}>
               <Icon name="star" />
@@ -69,6 +69,7 @@ export function Projects({
         {displayedProjects.map((project, index) => (
           <article
             className={`${styles.card} ${reveal} reveal-delay-${Math.min(index + 1, 4)}`}
+            id={project.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}
             key={project.name}
           >
             <div className={styles.cardTop}>

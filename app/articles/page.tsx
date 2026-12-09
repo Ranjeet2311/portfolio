@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../lib/seo";
 import Link from "next/link";
 import { Icon } from "../components/ui/Icon";
 import { posts } from "../data/blog-posts";
 import styles from "./page.module.scss";
 
-export const metadata: Metadata = {
-  title: "Articles | Ranjeet Kumar",
-  description:
-    "Ideas, lessons, and practical insights on software development and engineering craft by Ranjeet Kumar.",
-};
+export const metadata: Metadata = pageMetadata(
+  "Articles | Ranjeet Kumar",
+  "Ideas, lessons, and practical insights on software development and engineering craft by Ranjeet Kumar.",
+  "/articles",
+);
 
 export default function ArticlesPage() {
   return (

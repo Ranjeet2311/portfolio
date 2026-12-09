@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "../../lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Icon } from "../../components/ui/Icon";
@@ -20,10 +21,11 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
 
   if (!post) return {};
 
-  return {
-    title: `${post.titleText} | Ranjeet Kumar`,
-    description: post.excerpt,
-  };
+  return pageMetadata(
+    `${post.titleText} | Ranjeet Kumar`,
+    post.excerpt,
+    `/articles/${post.slug}`,
+  );
 }
 
 export default async function ArticlePage({ params }: ArticlePageProps) {

@@ -1,4 +1,5 @@
 import type { StrengthItem } from "../types/portfolio";
+import Link from "next/link";
 import { Icon } from "./ui/Icon";
 import styles from "./About.module.scss";
 
@@ -34,6 +35,11 @@ export function About({ strengths }: AboutProps) {
             weigh the trade-offs, and choose an approach that fits the constraints.
             I value clear communication, maintainable code, and following the work
             through testing, release, and production support.
+          </p>
+          <p className={styles.copy}>
+            Explore my <Link href="/services">frontend and full-stack development services</Link>,
+            including application architecture, API integration, and website maintenance
+            for businesses in Slovenia and remotely across Europe.
           </p>
         </div>
 
