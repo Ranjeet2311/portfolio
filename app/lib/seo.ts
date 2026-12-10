@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://www.ranjeet.dev";
+export const SITE_URL = "https://ranjeet.dev";
 export const SITE_NAME = "Ranjeet Kumar";
 export const HOME_TITLE = "Frontend & Full-Stack Developer in Ljubljana | Ranjeet Kumar";
 export const HOME_DESCRIPTION =
