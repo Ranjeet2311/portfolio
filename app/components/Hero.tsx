@@ -1,5 +1,6 @@
 import type { StatItem } from "../types/portfolio";
 import { Icon } from "./ui/Icon";
+import { CvSelect } from "./CvSelect";
 import styles from "./Hero.module.scss";
 
 export type HeroProps = {
@@ -15,7 +16,9 @@ export function Hero({ stats }: HeroProps) {
             <span className={styles.availableDot} />
             Open to work / EU
           </div>
-          <div className={styles.tag}>Senior Full Stack Engineer</div>
+          <div className={styles.tag}>
+            Senior Frontend & Full-Stack Engineer
+          </div>
           <h1 className={styles.heading}>
             Crafting web apps that <br /> <i>scale</i> and <i>last</i>
           </h1>
@@ -45,18 +48,44 @@ export function Hero({ stats }: HeroProps) {
               <Icon name="arrow-right" />
               View my work
             </a>
-            <a
-              className="button ghostButton"
-              href="/Ranjeet-Kumar-CV.pdf"
-              download
-            >
-              <Icon name="download" />
-              Download CV
-            </a>
             <a className="button ghostButton" href="#contact">
               <Icon name="mail" />
               Get in touch
             </a>
+            <CvSelect />
+            {/* <details className="dropdown">
+              <summary className="btn m-1">Download CV</summary>
+              <ul className="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
+                <li>
+                  <a
+                    className="button ghostButton"
+                    href="/ranjeet_kr_FE.pdf"
+                    download
+                  >
+                    <Icon name="download" />
+                    Frontend CV
+                  </a>
+                </li>
+                <li>
+                  <a
+                    className="button ghostButton"
+                    href="/ranjeet_kr_FS.pdf"
+                    download
+                  >
+                    <Icon name="download" />
+                    Full stack CV
+                  </a>
+                </li>
+              </ul>
+            </details> */}
+            {/* <a
+              className="button ghostButton"
+              href="/ranjeet_kr_FE.pdf"
+              download
+            >
+              <Icon name="download" />
+              Download CV
+            </a> */}
           </div>
         </div>
       </div>
@@ -70,7 +99,9 @@ export function Hero({ stats }: HeroProps) {
             <span className={styles.termTitle}>ranjeet ~ zsh</span>
           </div>
           <div className={styles.termBody}>
-            <div className={styles.comment}>// senior full stack engineer</div>
+            {/* <div className={styles.comment}>
+              // Senior Frontend & Full-Stack Engineer
+            </div> */}
             <div className={styles.codeBlock}>
               <div>
                 <span className={styles.keyword}>const</span>{" "}
@@ -84,7 +115,7 @@ export function Hero({ stats }: HeroProps) {
                 <div>
                   <span className={styles.keyword}>role</span>:{" "}
                   <span className={styles.string}>
-                    "Senior Full Stack Engineer"
+                    "Senior Frontend & Full-Stack Engineer"
                   </span>
                   ,
                 </div>
@@ -102,11 +133,11 @@ export function Hero({ stats }: HeroProps) {
                 </div>
                 <div className={styles.stackItems}>
                   {[
+                    "React",
                     "Next.js",
+                    "TypeScript",
                     "Angular",
                     "Vue",
-                    "React",
-                    "TypeScript",
                     "Node.js",
                     "Express",
                     "Docker",

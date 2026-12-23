@@ -142,6 +142,108 @@
   gap: 10px;
 }
 
+.cvControl {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: var(--mid);
+
+  > i {
+    position: absolute;
+    left: 22px;
+    pointer-events: none;
+    font-size: var(--text-body);
+  }
+}
+
+select.cvSelect {
+  padding-left: 45px;
+  padding-right: 22px;
+  transition: none;
+
+  &:hover {
+    background: var(--white);
+    border-color: var(--line);
+    color: var(--mid);
+    box-shadow: none;
+    transform: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  option {
+    background: var(--white);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: var(--text-small);
+    font-weight: 500;
+  }
+
+  option:disabled {
+    color: var(--muted);
+  }
+}
+
+@supports (appearance: base-select) {
+  select.cvSelect {
+    appearance: base-select;
+    gap: 12px;
+
+    &::picker-icon {
+      color: var(--muted);
+      transition: none;
+    }
+
+    &::picker(select) {
+      appearance: base-select;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      box-shadow: 0 8px 24px var(--accent-shadow-soft);
+      margin-top: 8px;
+      padding: 6px;
+    }
+
+    option {
+      align-items: center;
+      border-radius: var(--radius-xs);
+      cursor: pointer;
+      gap: 8px;
+      padding: 10px 14px;
+
+      &:hover,
+      &:focus-visible {
+        background: var(--glow);
+        color: var(--accent);
+        outline: none;
+      }
+
+      &:checked {
+        background: var(--surface);
+        color: var(--accent);
+      }
+
+      &::checkmark {
+        color: var(--accent);
+      }
+
+      a {
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+        color: inherit;
+        font: inherit;
+        padding: 0;
+        transition: none;
+        transform: none;
+      }
+    }
+  }
+}
+
 .right {
   min-width: 0;
   animation: fade-in 1s var(--ease) 0.4s both;
